@@ -44,6 +44,61 @@ answer:0
 },
 
 {
+question:"Which command is used to view running Docker containers?",
+options:[
+"docker images",
+"docker ps",
+"docker build",
+"docker run"
+],
+answer:1
+},
+
+{
+question:"Which command is used to create a Kubernetes deployment?",
+options:[
+"kubectl run",
+"kubectl create deployment",
+"kubectl expose",
+"kubectl apply"
+],
+answer:1
+},
+
+{
+question:"Which file contains Jenkins pipeline code?",
+options:[
+"Dockerfile",
+"pipeline.yml",
+"Jenkinsfile",
+"build.gradle"
+],
+answer:2
+},
+
+{
+question:"Which Git command is used to download a repository?",
+options:[
+"git clone",
+"git commit",
+"git push",
+"git merge"
+],
+answer:0
+},
+
+{
+question:"Which command is used to check Kubernetes pods?",
+options:[
+"kubectl get pods",
+"kubectl get nodes",
+"kubectl describe pod",
+"kubectl logs"
+],
+answer:0
+},
+
+{
 question:"Docker is mainly used for?",
 options:[
 "Gaming",
